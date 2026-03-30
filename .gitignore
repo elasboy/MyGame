@@ -1,0 +1,58 @@
+# Unity .gitignore by GitHub
+# https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+## Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+## Visual Studio
+.vs/
+*.csproj
+*.csproj.user
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.unityproj/
+
+## MonoDevelop
+*.pidb
+*.userprefs
+
+## JetBrains Rider
+.idea/
+*.iml
+
+## Unity3D cache
+*.cache
+
+## System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Log files
+*.log
+
+## OS generated
+.Spotlight-V100
+.Trashes
+
+## Ignore Unity specific files (optional)
+# *.unity
+# *.prefab
+# *.mat
+# *.anim
+# *.controller
+
+## Ignore sensitive files (uncomment if needed)
+# *.env
+# config.secret.json
+# *.key
+# *.pem
